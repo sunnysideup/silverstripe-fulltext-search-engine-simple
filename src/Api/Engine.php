@@ -64,7 +64,7 @@ class Engine
             $word = $splitWord;
             if ('"' === $word[0]) {
                 while (++$i < count($splitWords)) {
-                    $subword = $splitWord;
+                    $subword = $splitWords[$i];
                     $word .= ' ' . $subword;
                     if (str_ends_with($subword, '"')) {
                         break;
