@@ -8,13 +8,17 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/fulltext-search-engine-simple/d/monthly)](https://packagist.org/packages/sunnysideup/fulltext-search-engine-simple)
 
 
-## Documentation
+## TL;DR
 
-
-
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/fulltext-search-engine-simple/classes.xhtml)
+How to get a list of 1000 results...
+```php
+$list = Sunnysideup\FullTextSearchEngineSimple\Api\Engine::get_matches(
+    'Keywords go here',
+    [SiteTree::class, File::class],
+    0,
+    1000
+);
+```
 
 
 ## Requirements
